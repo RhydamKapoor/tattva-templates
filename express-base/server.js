@@ -3,7 +3,6 @@ import cors from 'cors'
 import dotenv from 'dotenv'
 import http from "http";
 import {Server} from 'socket.io'
-import '@dotenvx/dotenvx'
 dotenv.config();
 
 const app = express()
